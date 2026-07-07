@@ -7,7 +7,6 @@ Welcome to my Python Bootcamp repository.
 Hi, I'm Dharmika Dhirde.
 
 - Diploma in Information Technology
-- Pursuing B.Tech in Information Technology
 - Aspiring Data Scientist
 - Learning Python, SQL, Power BI and Machine Learning
 
